@@ -1,0 +1,9 @@
+{
+  "created_task": {
+    "id": "sample-1",
+    "name": "Print Hello",
+    "owner": "Test",
+    "command": "echo Hello World!"
+  },
+  "execution_output": "Simulated output for command: echo Hello World!"
+}
